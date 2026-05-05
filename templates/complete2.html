@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>File Safe</title>
+
+```
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+```
+
+</head>
+
+<body class="result-page">
+    <div class="card success">
+        <h1>✅ File is Safe</h1>
+        <p>No malware detected.</p>
+        <a href="{{ url_for('index') }}">⬅ Go Back</a>
+    </div>
+</body>
+</html>

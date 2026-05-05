@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Malware Detection</title>
+
+```
+<!-- Correct Flask CSS linking -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+```
+
+</head>
+<body>
+
+```
+<div class="container">
+    
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="{{ url_for('index') }}">HOME</a>
+        <a href="{{ url_for('scan') }}">UPLOAD</a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="content">
+        <h1>MALWARE DETECTION</h1>
+
+        <p>
+            In recent years, the malware industry has become a well-organized revenue involving large amounts of money.
+            Well-funded multiple cyber syndicates invest heavily in technologies and capabilities built to evade traditional
+            protection, requiring anti-malware vendors to develop counter mechanisms for finding and deactivating them.
+            In the meantime, they inflict real financial loss and breakdown critical infrastructure of the affected business systems.
+        </p>
+
+        <p>
+            The major challenges that anti-malware faces today is the vast amounts of data and files which need to be evaluated
+            for potential malicious intent, but in recent events it has been seen that the viruses are constantly modified and/or
+            obfuscated using various tactics, such that they look like many different files.
+        </p>
+
+        <p>
+            To address this issue, we have used the deep feature extraction properties of the neural network to analyze a file
+            and classify whether it is malware or not.
+        </p>
+
+        <!-- Button -->
+        <a href="{{ url_for('scan') }}" class="btn">Scan for malware</a>
+    </div>
+
+</div>
+```
+
+</body>
+</html>

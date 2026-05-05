@@ -1,0 +1,152 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5 url('../images/bg_image.jpg') no-repeat center center/cover;
+    height: 100vh;
+    text-align: center;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Navbar */
+.navbar {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 20px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Content */
+.content {
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffffff;
+}
+
+/* Title */
+.content h1 {
+    font-size: 48px;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Paragraphs */
+.content p {
+    font-size: 13px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: 1px solid #ffffff;
+    text-decoration: none;
+    color: #f5f5f5;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #333;
+    color: #fff;
+}
+
+/* Scan page */
+.scan-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.scan-wrapper {
+    width: min(420px, 92%);
+    padding: 36px 32px;
+    background: rgba(12, 18, 35, 0.72);
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(10px);
+}
+
+.scan-wrapper h1 {
+    font-size: 30px;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+}
+
+.scan-file-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    outline: none;
+    cursor: pointer;
+}
+
+.scan-file-input::-webkit-file-upload-button {
+    border: none;
+    background: transparent;
+    color: #fff;
+    padding: 0;
+    cursor: pointer;
+}
+
+.scan-btn {
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px 0;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4b9aff 0%, #1d47ff 100%);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.2s ease;
+    box-shadow: 0 18px 35px rgba(35, 88, 255, 0.28);
+}
+
+.scan-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 24px 42px rgba(35, 88, 255, 0.36);
+}
+
+.scan-btn:active {
+    transform: translateY(0);
+    opacity: 0.95;
+}

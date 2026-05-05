@@ -1,0 +1,7 @@
+venv/
+Temporary_loc/
+Testing_img_target/
+__pycache__/
+*.pyc
+*.model
+*.png
